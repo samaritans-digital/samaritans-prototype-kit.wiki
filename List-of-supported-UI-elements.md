@@ -128,3 +128,7 @@ Collect quick feedback from users.
     </form>
 </section>
 ```
+
+## Lede
+
+Add the class `.lede` to a parapgraph element to make it larger. Ideal for an introductory paragraph.
