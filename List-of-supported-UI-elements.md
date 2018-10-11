@@ -26,6 +26,14 @@ Also add the modifier class `button--start` for a button that stands out more, i
 </a>
 ```
 
+## Page context
+
+A small subtitle for above the main page title
+
+```
+<p class="page-context">Welcome</p>
+```
+
 ## Page title
 
 Give the first heading on a page extra emphasis
@@ -94,12 +102,12 @@ Native HTML5 accordion with collapsible sections.
 </div>
 ```
 
-## Inset box
-Emphasise content on a page by insetting it.
+## Panel
+Emphasise content on a page by putting it in a panel.
 
 ```
-<div class="inset">
-    <h2>Inset box</h2>
+<div class="panel">
+    <h2>Panel title</h2>
     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p>
 </div>
 ```
@@ -113,6 +121,16 @@ Help users navigate by showing their position in the site hierarchy.
     <li class="breadcrumbs__list-item"><a href="#" class="breadcrumbs__link">Support and information</a></li>
     <li class="breadcrumbs__list-item">If you're having a difficult time</li>
 </ul>
+```
+
+## Inset text
+
+Emphasise important text by insetting it
+
+```
+<blockquote class="inset">
+    <p>You have chosen to volunteer in Birmingham, but you can choose where and when you do your training.</p>
+</blockquote>
 ```
 
 ## Useful page widget
