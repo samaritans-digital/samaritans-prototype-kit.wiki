@@ -104,3 +104,17 @@ Help users navigate by showing their position in the site hierarchy.
     <li class="breadcrumbs__list-item">If you're having a difficult time</li>
 </ul>
 ```
+
+## Useful page widget
+
+Collect quick feedback from users.
+
+```
+<section class="useful-page">
+    <p class="useful-page__message">Was this page useful?</p>
+    <form class="useful-page__buttons">
+        <button class="useful-page__button" type="submit">Yes</button>
+        <button class="useful-page__button" type="submit">No</button>
+    </form>
+</section>
+```
