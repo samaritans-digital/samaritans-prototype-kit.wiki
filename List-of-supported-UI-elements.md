@@ -61,13 +61,34 @@ Native HTML5 accordion with collapsible sections.
 
 ```
 <div class="accordion">
-        <details class="accordion__item">
-            <summary class="accordion__summary"><h4 class="accordion__title">Lacking energy or feeling tired</h4></summary>
-           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p> 
-        </details>
-        <details class="accordion__item">
-            <summary class="accordion__summary"><h4 class="accordion__title">Feeling restless or agitated</h4></summary>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p>
-        </details>
+    <details class="accordion__item">
+        <summary class="accordion__summary"><h4 class="accordion__title">Lacking energy or feeling tired</h4></summary>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p> 
+    </details>
+    <details class="accordion__item">
+        <summary class="accordion__summary"><h4 class="accordion__title">Feeling restless or agitated</h4></summary>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p>
+    </details>
 </div>
+```
+
+## Inset box
+Emphasise content on a page by insetting it.
+
+```
+<div class="inset">
+    <h2>Inset box</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p>
+</div>
+```
+## Breadcrumbs
+
+Help users navigate by showing their position in the site hierarchy.
+
+```
+<ul class="breadcrumbs">
+    <li class="breadcrumbs__list-item"><a href="/" class="breadcrumbs__link"><i class="fas fa-home"></i></a></li>
+    <li class="breadcrumbs__list-item"><a href="#" class="breadcrumbs__link">Support and information</a></li>
+    <li class="breadcrumbs__list-item">If you're having a difficult time</li>
+</ul>
 ```
