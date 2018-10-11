@@ -16,8 +16,7 @@ Also add the modifier class `button--start` for a button that stands out more, i
 
 Previous and next buttons, plus page numbers.
 
-`
-<section class="pagination">
+`<section class="pagination">
     <a class="pagination__previous" href="#" >Previous page</a>
     <ul class="pagination__numbers">
         <li><span  href="#" class="pagination__number pagination__number--current">1</span></li>
@@ -27,5 +26,4 @@ Previous and next buttons, plus page numbers.
         ...
     </ul>
     <a class="pagination__next" href="#" >Next page</a>
-</section>
-`
+</section>`
