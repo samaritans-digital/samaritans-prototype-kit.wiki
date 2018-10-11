@@ -29,3 +29,17 @@ Previous and next buttons, plus page numbers.
     <a class="pagination__next" href="#" >Next page</a>
 </section>
 ```
+
+## Card
+
+A clickable card with an image, headline and description.
+
+```
+    <div class="card">
+        <img class="card__image" src="http://placehold.it/300x200"/>
+        <a class="card__link" href="#">
+            <h3 class="card__title">Page title</h3>
+            <p class="card__description">All about service on that page</p>
+        </a>
+    </div>
+```
