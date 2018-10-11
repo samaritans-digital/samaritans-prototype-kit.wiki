@@ -35,11 +35,22 @@ Previous and next buttons, plus page numbers.
 A clickable card with an image, headline and description.
 
 ```
-    <div class="card">
-        <img class="card__image" src="http://placehold.it/300x200"/>
-        <a class="card__link" href="#">
-            <h3 class="card__title">Page title</h3>
-            <p class="card__description">All about service on that page</p>
-        </a>
-    </div>
+<div class="card">
+    <img class="card__image" src="http://placehold.it/300x200"/>
+    <a class="card__link" href="#">
+        <h3 class="card__title">Page title</h3>
+        <p class="card__description">All about service on that page</p>
+    </a>
+</div>
+```
+
+## Download
+
+A call to action for a downloadable file.
+
+```
+<div class="download">
+    <a class="download__link" href="#">Full list of Samaritans branches</a>
+    <p class="download__details">182kb - PDF</p>
+</div>
 ```
