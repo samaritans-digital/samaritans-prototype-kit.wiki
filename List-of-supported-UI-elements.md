@@ -54,3 +54,20 @@ A call to action for a downloadable file.
     <p class="download__details">182kb - PDF</p>
 </div>
 ```
+
+## Accordion
+
+Native HTML5 accordion with collapsible sections.
+
+```
+<div class="accordion">
+        <details class="accordion__item">
+            <summary class="accordion__summary"><h4 class="accordion__title">Lacking energy or feeling tired</h4></summary>
+           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p> 
+        </details>
+        <details class="accordion__item">
+            <summary class="accordion__summary"><h4 class="accordion__title">Feeling restless or agitated</h4></summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et risus mauris.</p>
+        </details>
+</div>
+```
