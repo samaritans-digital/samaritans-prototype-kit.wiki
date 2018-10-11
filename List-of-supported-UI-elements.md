@@ -1,3 +1,13 @@
+## Grid system
+
+You can create, two, three and four column grids by adding the appropriate class to a container element:
+
+* `.grid-2-columns`
+* `.grid-3-columns`
+* `.grid-4-columns`
+
+If you want an element inside a grid to span two columns rather than one (eg. for a main content area and sidebar), give it the class `.main-content`.
+
 ## Button
 
 Add the class of `button` to a link or button element.
